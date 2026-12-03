@@ -42,8 +42,6 @@ I'm a Software Engineering student (PPLG) interested in backend development, ful
 
 </div>
 
-<br>
-
 ## `coding philosophy`
 
 <div align="center">
