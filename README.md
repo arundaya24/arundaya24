@@ -34,35 +34,12 @@ I'm a Software Engineering student (PPLG) interested in backend development, ful
   <br /><br />
 
 
-  <!-- Animasi ular: muncul setelah workflow "Generate Snake Animation" dijalankan (tab Actions) -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arundaya24/arundaya24/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arundaya24/arundaya24/output/github-snake.svg" />
   </picture>
 
 </div>
-
-## `coding philosophy`
-
-<div align="center">
-
-<br>
-
-### *Di sisa kewarasannya, ia merangkai aksara di tengah badai logika.*
-
-### *Ketika sang mesin kehabisan suara, jemarinya dipaksa menjadi algoritma.*
-
-<br>
-
-### *In the remnants of his sanity, he weaves letters amid a storm of logic.*
-
-### *When the machine runs out of words, his fingers are forced to become algorithms.*
-
-<br>
-
-</div>
-
-<br>
 
 ## `contribution snake`
 
