@@ -20,7 +20,7 @@ I'm a Software Engineering student (PPLG) interested in backend development, ful
 ## `tech stack`
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=php,js,python,cpp,laravel,react,flutter,tailwind,bootstrap,mysql,git,github,vscode,arduino" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,cpp,ruby,laravel,react,bootstrap,tailwind,mysql,vercel,netlify,github,arduino,figma" />
 </div>
 
 <br>
